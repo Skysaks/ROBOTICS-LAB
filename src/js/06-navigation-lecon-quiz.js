@@ -9,7 +9,7 @@ function initPages(thumbs){
  $('#lofi').onclick=lofi;$('#bLofi').onclick=lofi;
  /* lesson */
  const lc=$('#lcards');LESSONS.forEach((l,i)=>{lc.append(h('div',{class:'lc'},h('span',{class:'mono'},'0'+(i+1)),h('h3',{},l[0]),h('p',{html:l[1]})));
-  if(i===2){const sv=h('div',{html:'<svg viewBox="0 0 400 90" preserveAspectRatio="none"><path id="pw" fill="none" stroke="#b8402c" stroke-width="2.5"/></svg>'}),bulb=h('div',{class:'bulb'}),out=h('code',{}),inp=h('input',{type:'range',min:0,max:255,value:127});
+  if(i===2){const sv=h('div',{html:'<svg viewBox="0 0 400 90" preserveAspectRatio="none"><path id="pw" fill="none" stroke="#b8402c" stroke-width="2.5"/></svg>'}),bulb=h('div',{class:'bulb'}),out=h('code',{}),inp=h('input',{'aria-label':'Duty cycle, 0 to 255',type:'range',min:0,max:255,value:127});
    const up=()=>{const v=+inp.value,d=v/255;let p='M0 '+(d>0?70:70);for(let k=0;k<8;k++){const x=k*50;p+=' L'+x+' 70 L'+x+' '+(d>0?20:70)+' L'+(x+50*d)+' '+(d>0?20:70)+' L'+(x+50*d)+' 70'}p+=' L400 70';$('#pw',sv).setAttribute('d',p);bulb.style.opacity=.12+d*.88;bulb.style.boxShadow='0 0 '+(d*60)+'px '+(d*14)+'px rgba(255,80,40,'+(d*.7)+')';out.textContent='analogWrite(9, '+v+');  // '+Math.round(d*100)+' % on';};inp.oninput=up;
    lc.append(h('div',{class:'lc pwm'},h('div',{},h('span',{class:'mono'},'Try it · PWM'),h('h3',{},'Drag to change the duty cycle'),inp,h('p',{style:'margin-top:8px'},out)),sv,bulb));up()}});
  /* quiz */

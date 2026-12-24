@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="styles/10-complements.css" data-bundle="styles"></head>
 <body>
 <header id="nav">
-  <a class="logo" href="#boards" data-go="boards"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="5" width="10" height="10" rx="2"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3"/></svg><span>Robotics Lab</span></a>
+  <a class="logo" aria-label="Robotics Lab" href="#boards" data-go="boards"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="5" width="10" height="10" rx="2"/><path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3"/></svg><span>Robotics Lab</span></a>
   <nav><a href="#boards" data-go="boards" class="on">Boards</a><a href="#workbench" data-go="workbench">Workbench</a><a href="#lesson" data-go="lesson">Lesson</a><a href="#quiz" data-go="quiz">Quiz</a><a href="#compare" data-go="compare">Compare</a><a href="#logbook" data-go="logbook">Logbook</a></nav>
   <button class="pill dark" id="lofi">Lofi <span class="bars"><i></i><i></i><i></i></span></button>
 </header>
@@ -83,7 +83,7 @@
     <div id="pal"></div>
     <div id="stage"><canvas id="bgl"></canvas><div id="calls"></div><div id="hint"></div><div id="btip" class="tip"></div><div id="selbar" hidden></div>
       <div id="try" class="glass" hidden></div></div>
-    <div id="side"><div class="tabs"><button data-t="steps" class="on">Steps</button><button data-t="code">Code</button><button data-t="serial">Serial</button><button data-t="parts">Parts</button></div><div class="body" id="sbody"></div></div>
+    <div id="side"><div class="tabs"><button data-t="steps" class="on">Steps</button><button data-t="code">Code</button><button data-t="serial">Serial</button><button data-t="parts">Parts</button></div><div class="body" id="sbody" tabindex="0" role="region" aria-label="Project panel"></div></div>
   </div>
 </section>
 
@@ -103,7 +103,7 @@
   <div class="intro"><div><div class="kick mono" data-n="04"><i></i>Compare</div><h2>Pick the right board</h2>
     <p class="lead">All eight side by side. Filter by what your project needs, then click a row to see the board in 3D.</p></div><div></div></div>
   <div class="chips" id="chips"></div>
-  <div class="tblw"><table><thead><tr><th>Board</th><th>Brain</th><th>Clock</th><th>Flash</th><th>RAM</th><th>Logic</th><th>I/O pins</th><th>Analog in</th><th>Wireless</th><th>Typical price</th><th>Best for</th></tr></thead><tbody id="ctb"></tbody></table></div>
+  <div class="tblw" tabindex="0" role="region" aria-label="Board comparison"><table><thead><tr><th>Board</th><th>Brain</th><th>Clock</th><th>Flash</th><th>RAM</th><th>Logic</th><th>I/O pins</th><th>Analog in</th><th>Wireless</th><th>Typical price</th><th>Best for</th></tr></thead><tbody id="ctb"></tbody></table></div>
 </section>
 <section class="sec" id="logbook">
   <div class="intro"><div><div class="kick mono" data-n="05"><i></i>Logbook</div><h2>Everything you built</h2>

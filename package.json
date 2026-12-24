@@ -1,6 +1,6 @@
 {
   "name": "robotics-lab",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Robotics Lab — apprendre l'électronique en assemblant cartes et modules en 3D.",
   "license": "UNLICENSED",
@@ -19,6 +19,7 @@
     "captures": "node scripts/captures.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0"
+    "@playwright/test": "1.63.0",
+    "axe-core": "4.11.0"
   }
 }
